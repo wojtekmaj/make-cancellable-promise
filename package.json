@@ -52,5 +52,5 @@
     "url": "git+https://github.com/wojtekmaj/make-cancellable-promise.git"
   },
   "funding": "https://github.com/wojtekmaj/make-cancellable-promise?sponsor=1",
-  "packageManager": "yarn@4.17.1"
+  "packageManager": "yarn@4.19.0"
 }
